@@ -7,10 +7,12 @@ check if the system is still stable.
 
 ![](plantuml-images/5ebf243a40e1d25d02e5ffa8bd588255bff783ab.png)
 
-<figure>
-<img src="images/release-flow.png" alt="Deploying a new release" />
-<figcaption aria-hidden="true">Deploying a new release</figcaption>
-</figure>
+In order to release a new version of the refactor tutor, only a [new
+release has to be
+tagged](https://github.com/ideas-edu/refactor-tutor/releases/new) on
+github. It is important that the tag name for this (in the dropdown
+choose tag, type in a new one to create a new tag) follows semantic
+versioning in the following format: `v0.0.0`.
 
 ## Considerations for running in the cloud
 

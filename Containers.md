@@ -1,7 +1,7 @@
 
-On the next page, in figure , an overview of the different Containers is
-given. This overview is not complete: it only contains the parts of the
-refactor tutor that are relevant to this project.
+On the next page, in the figure below an overview of the different
+Containers is given. This overview is not complete: it only contains the
+parts of the refactor tutor that are relevant to this project.
 
 The tutor consists of a Domain Reasoner, a datatype from the Ideas
 framework. This Domain Reasoner contains all necessary configuration for
